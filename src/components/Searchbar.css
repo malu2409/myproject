@@ -1,0 +1,36 @@
+.searchbar-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 12px 0;
+}
+
+/* nice container */
+.searchbar-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background: #ffffff;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  border: 1px solid #ddd;
+}
+
+/* input style */
+.searchbar-input {
+  border: none;
+  outline: none;
+  min-width: 260px;
+  font-size: 14px;
+}
+
+/* subtle placeholder + focus */
+.searchbar-input::placeholder {
+  color: #999;
+}
+
+.searchbar-box:focus-within {
+  box-shadow: 0 0 0 2px rgba(255,140,0,0.4);
+  border-color: #ff8c00;
+}
